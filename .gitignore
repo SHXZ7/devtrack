@@ -10,10 +10,7 @@ out/
 *.tsbuildinfo
 
 # Environment files — NEVER commit these
-.env
-.env.local
 .env.local*
-.env.production
 .env.*.local
 
 # Next.js
@@ -28,7 +25,6 @@ npm-debug.log*
 Thumbs.db
 
 # IDE
-.vscode/
 .idea/
 *.swp
 
@@ -40,7 +36,6 @@ desktop.ini
 test-results/
 
 .vercel
-.env*
 
 # PWA artifacts
 public/sw.js
@@ -77,4 +72,4 @@ coverage/
 playwright-report/
 
 .vercel
-.env*
+config.bat
