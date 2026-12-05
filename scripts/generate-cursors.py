@@ -13,6 +13,8 @@ Run: python scripts/generate-cursors.py
 from pathlib import Path
 from PIL import Image
 
+import utils.transport
+import utils.session
 OUT = Path(__file__).resolve().parent.parent / "public" / "cursors"
 
 OUTLINE = (11, 16, 32, 255)
